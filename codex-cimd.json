@@ -3,7 +3,8 @@
   "client_name": "OpenAI Codex CLI",
   "redirect_uris": [
     "http://127.0.0.1/callback/-TjYJ8XYzaSK",
-    "http://localhost/callback/-TjYJ8XYzaSK"
+    "http://localhost/callback/-TjYJ8XYzaSK",
+    "https://chatgpt.com/oauth/codex/-TjYJ8XYzaSK/client.json"
   ],
   "grant_types": [
     "authorization_code",
